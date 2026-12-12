@@ -1517,7 +1517,7 @@ const CAMPUS = (window.LM_CAMPUSES && window.LM_CAMPUSES[CAMPUS_ID]) || {
     passcode: "admin",
     apiUrl: "",
     logoFile: "Dummy-logo.png",
-    stampFile: "Dummy-stamp.jpg",
+    stampFile: "Dummy-stamp.png",
     logoVersion: "1",
     stampVersion: "1"
 };
@@ -3858,7 +3858,7 @@ function ensureLmStampDataUrl() {
             }
         };
         img.onerror = () => resolve("");
-        img.src = `${CAMPUS.stampFile || "Dummy-stamp.jpg"}?v=${CAMPUS.stampVersion || "1"}`;
+        img.src = `${CAMPUS.stampFile || "Dummy-stamp.png"}?v=${CAMPUS.stampVersion || "1"}`;
     });
 }
 

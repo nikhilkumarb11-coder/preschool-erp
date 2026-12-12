@@ -17,9 +17,9 @@ window.LM_CAMPUSES = {
         passcode: "admin",
         apiUrl: "https://script.google.com/macros/s/AKfycbyaykhdrvyBUCNwruy0IGGpDK4zG14QaoHG1cYurVDww6qMsBIRuIfg7NxygrE6KLha8w/exec",
         logoFile: "Dummy-logo.png",
-        stampFile: "Dummy-stamp.jpg",
-        logoVersion: "2",
-        stampVersion: "1",
+        stampFile: "Dummy-stamp.png",
+        logoVersion: "3",
+        stampVersion: "2",
         upiId: "",
         upiName: "",
         classes: [

@@ -1,11 +1,12 @@
 /* Offline support for the campus ERP. Bump CACHE_VERSION when changing this file. */
-const CACHE_VERSION = "lm-erp-v10";
+const CACHE_VERSION = "lm-erp-v11";
 const CORE_FILES = [
     "./",
     "./index.html",
     "./campuses.js",
     "./pay.html",
     "./Dummy-logo.png",
+    "./Dummy-stamp.png",
     "./icons/dummy-192.png"
 ];
 const CDN_HOSTS = ["cdn.tailwindcss.com", "cdn.jsdelivr.net", "fonts.googleapis.com", "fonts.gstatic.com"];
